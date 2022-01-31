@@ -1,4 +1,4 @@
-OSDMigrateAdditionalCaptureOptions
+## OSDMigrateAdditionalCaptureOptions
 
 Value: /ue:%computername%\*
 
