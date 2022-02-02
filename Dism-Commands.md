@@ -18,8 +18,13 @@ Dism /Capture-Image /ImageFile:c:\data\myData.wim /CaptureDir:C:\data\dataFiles 
 
 ## Injecting Drivers on Boot Images with Dism
 
-DISM /Mount-Wim /WimFile:C:\Mount\boot_x64.wim /Index:1 /MountDir:C:\Mount\BootWIM
+Dism /Mount-Image /ImageFile:C:\test\images\install.wim /MountDir:C:\test\offline
+
 ### Use the following DISM command to add the driver(s):
-DISM /Image:C:\Mount\BootWIM /Add-Driver /Driver:C:\Mount\Drivers /recurse
+Dism /Image:C:\test\offline /Add-Driver /Driver:c:\drivers /Recurse
+
+### Verify if the drivers was added
+Dism /Image:C:\test\offline /Get-Drivers
+
 ### Use the following DISM command to unmount the Boot.wim:
-DISM /Unmount-Wim /MountDir:C:\Mount\BootWIM /Commit
+Dism /Unmount-Image /MountDir:C:\test\offline /Commit
