@@ -15,3 +15,11 @@ Previous methods of transferring data to a Windows installation required the use
 In unattended installations, the Windows image to install is specified by the OSImage setting in the Microsoft-Windows-Setup component. You can add one or more DataImage settings in the Microsoft-Windows-Setup component that represent additional data images that you add to the system.
 
 Dism /Capture-Image /ImageFile:c:\data\myData.wim /CaptureDir:C:\data\dataFiles /Name:MyData
+
+## Injecting Drivers on Boot Images with Dism
+
+DISM /Mount-Wim /WimFile:C:\Mount\boot_x64.wim /Index:1 /MountDir:C:\Mount\BootWIM
+### Use the following DISM command to add the driver(s):
+DISM /Image:C:\Mount\BootWIM /Add-Driver /Driver:C:\Mount\Drivers /recurse
+### Use the following DISM command to unmount the Boot.wim:
+DISM /Unmount-Wim /MountDir:C:\Mount\BootWIM /Commit
