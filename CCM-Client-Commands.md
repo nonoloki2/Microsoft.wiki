@@ -1,6 +1,6 @@
 ### Reseting CCM Client Policies
 
-'CD\'
+""""""cd\"""""
 cd C:\Windows\System32\GroupPolicy\Machine
 del /f /q Registry.pol
 
