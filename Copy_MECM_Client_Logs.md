@@ -1,4 +1,4 @@
-$Logshare = "\\GDC1DSCMIDE005\Logs"
+$Logshare = "\\mecm\ComputerLogs"
 #Get path for SCCM client Log files
 $Logpath = Get-ItemProperty -path HKLM:\Software\Microsoft\CCM\Logging\@Global
 $Log = $logpath.LogDirectory
