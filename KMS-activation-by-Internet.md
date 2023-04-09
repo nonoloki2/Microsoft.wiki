@@ -85,7 +85,10 @@ WXY84-JN2Q9-RBCCQ-3Q3J3-3PFJ6
 chave slmgr /ipk chave
 
 ### servidor KMS
-slmgr /skms kms8.msguides.com
+
+cd /d %ProgramFiles%\Microsoft Office\Office16
+cd /d %ProgramFiles(x86)%\Microsoft Office\Office16
+cscript ospp.vbs /sethst:kms8.msguides.com ou kms9.msguides.com
 
 ### ativação
 slmgr /ato
