@@ -22,6 +22,10 @@ SELECT * FROM Win32_ComputerSystemProduct WHERE Version = 'ThinkPad L14 Gen 1'
 
 SELECT * FROM Win32_ComputerSystem WHERE Model LIKE "%20U5%" OR Model LIKE "%20U6%" OR Model LIKE "%20U7%" OR Model LIKE "%20U8%"
 
+# You can use WMI query by SKU in specific situations
+SELECT * FROM Win32_ComputerSystem WHERE SystemSKUNumber = "0BE3"
+
+
 
 
 
