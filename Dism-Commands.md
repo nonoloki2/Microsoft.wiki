@@ -18,7 +18,7 @@ Dism /Capture-Image /ImageFile:c:\data\myData.wim /CaptureDir:C:\data\dataFiles 
 
 ## Injecting Drivers on Boot Images with Dism
 
-Dism /Mount-Image /ImageFile:C:\test\images\install.wim /MountDir:C:\test\offline
+Dism /Mount-Image /ImageFile:C:\test\images\install.wim /index:1 /MountDir:C:\test\offline
 
 ### Use the following DISM command to add the driver(s):
 Dism /Image:C:\test\offline /Add-Driver /Driver:c:\drivers /Recurse
