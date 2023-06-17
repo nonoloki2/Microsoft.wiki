@@ -83,6 +83,8 @@ WXY84-JN2Q9-RBCCQ-3Q3J3-3PFJ6
 
 ### Activacting Operation Systems
 chave slmgr /ipk chave
+Open an elevated command prompt (as administrator)
+slmgr.vbs /skms kms9.msguides.com
 
 ### servidor KMS
 
