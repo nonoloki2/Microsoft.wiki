@@ -85,12 +85,14 @@ WXY84-JN2Q9-RBCCQ-3Q3J3-3PFJ6
 chave slmgr /ipk chave
 Open an elevated command prompt (as administrator)
 slmgr.vbs /skms kms9.msguides.com
+cscript ospp.vbs /act
 
 ### servidor KMS
 
 cd /d %ProgramFiles%\Microsoft Office\Office16
 cd /d %ProgramFiles(x86)%\Microsoft Office\Office16
-cscript ospp.vbs /sethst:kms8.msguides.com ou kms9.msguides.com
+cscript ospp.vbs /sethst:kms9.msguides.com ou kms8.msguides.com 
+cscript ospp.vbs /inpkey:FXYTK-NJJ8C-GB6DW-3DYQT-6F7TH
 
 ### ativação
 slmgr /ato
